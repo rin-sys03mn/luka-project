@@ -1,0 +1,172 @@
+[
+  {
+    "id": "asplenium_plicatum_unicorn",
+    "name": "アスプレニウム プリカーツム ユニコーン",
+    "nickname": "ユニコーン",
+    "humidity": {
+      "min": 60,
+      "max": 80
+    },
+    "lux": {
+      "min": 200,
+      "max": 5000
+    },
+    "priority": "medium",
+    "image": "asplenium_plicatum_unicorn.png",
+    "photo": "asplenium_plicatum_unicorn_real.jpg",
+    "character": "asplenium_plicatum_unicorn.png"
+  },
+  {
+    "id": "pilea_glauca",
+    "name": "ピレア グラウカ",
+    "nickname": "グラウカ",
+    "humidity": {
+      "min": 50,
+      "max": 70
+    },
+    "lux": {
+      "min": 300,
+      "max": 5000
+    },
+    "priority": "medium",
+    "image": "pilea_glauca.png",
+    "photo": "pilea_glauca_real.jpg",
+    "character": "pilea_glauca.png"
+  },
+  {
+    "id": "hoya_compacta",
+    "name": "ホヤ コンパクタ",
+    "nickname": "コンパクタ",
+    "humidity": {
+      "min": 40,
+      "max": 70
+    },
+    "lux": {
+      "min": 500,
+      "max": 10000
+    },
+    "priority": "medium",
+    "image": "hoya_compacta.png",
+    "photo": "hoya_compacta_real.jpg",
+    "character": "hoya_compacta.png"
+  },
+  {
+    "id": "tradescantia_zebrina",
+    "name": "トラディスカンチア ゼブリナ",
+    "nickname": "ゼブリナ",
+    "humidity": {
+      "min": 40,
+      "max": 70
+    },
+    "lux": {
+      "min": 500,
+      "max": 10000
+    },
+    "priority": "medium",
+    "image": "tradescantia_zebrina.png",
+    "photo": "tradescantia_zebrina_real.jpg",
+    "character": "tradescantia_zebrina.png"
+  },
+  {
+    "id": "ficus_benghalensis_water",
+    "name": "フィカス・ベンガレンシス（水差し）",
+    "nickname": "ベンガレンシス",
+    "humidity": {
+      "min": 50,
+      "max": 70
+    },
+    "lux": {
+      "min": 500,
+      "max": 10000
+    },
+    "priority": "medium",
+    "image": "ficus_benghalensis_water.png",
+    "photo": "ficus_benghalensis_water_real.jpg",
+    "character": "ficus_benghalensis_water.png"
+  },
+  {
+    "id": "sansevieria",
+    "name": "サンスベリア",
+    "nickname": "サンスベリア",
+    "humidity": {
+      "min": 30,
+      "max": 60
+    },
+    "lux": {
+      "min": 300,
+      "max": 10000
+    },
+    "priority": "medium",
+    "image": "sansevieria.png",
+    "photo": "sansevieria_real.jpg",
+    "character": "sansevieria.png"
+  },
+  {
+    "id": "sansevieria_stuckyi",
+    "name": "サンスベリア スタッキー",
+    "nickname": "スタッキー",
+    "humidity": {
+      "min": 30,
+      "max": 60
+    },
+    "lux": {
+      "min": 500,
+      "max": 15000
+    },
+    "priority": "medium",
+    "image": "sansevieria_stuckyi.png",
+    "photo": "sansevieria_stuckyi_real.jpg",
+    "character": "sansevieria_stuckyi.png"
+  },
+  {
+    "id": "brachycaulos",
+    "name": "ブラキカウロス",
+    "nickname": "ブラキ",
+    "humidity": {
+      "min": 40,
+      "max": 70
+    },
+    "lux": {
+      "min": 100,
+      "max": 20000
+    },
+    "priority": "high",
+    "image": "brachycaulos.png",
+    "photo": "brachycaulos_real.jpg",
+    "character": "brachycaulos.png"
+  },
+  {
+    "id": "caput_medusae",
+    "name": "カピタータ",
+    "nickname": "カピタータ",
+    "humidity": {
+      "min": 40,
+      "max": 70
+    },
+    "lux": {
+      "min": 100,
+      "max": 20000
+    },
+    "priority": "high",
+    "image": "caput_medusae.png",
+    "photo": "caput_medusae_real.jpg",
+    "character": "caput_medusae.png"
+  },
+  {
+    "id": "aromaticus",
+    "name": "アロマティカス",
+    "nickname": "アロマティカス",
+    "humidity": {
+      "min": 40,
+      "max": 65
+    },
+    "lux": {
+      "min": 500,
+      "max": 10000
+    },
+    "priority": "medium",
+    "image": "aromaticus.png",
+    "photo": "aromaticus_real.jpg",
+    "character": "aromaticus.png"
+  }
+]

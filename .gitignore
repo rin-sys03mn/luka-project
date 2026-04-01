@@ -1,0 +1,24 @@
+# 仮想環境
+venv/
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+*.pyo
+
+# データ・ログ（実データは除外）
+data/*.csv
+data/*.log
+data/chat_history.csv
+
+# バックアップ（念のため残しておく）
+*.bak
+*.bak_*
+*.bad_*
+*.bk
+
+# 設定（APIキーなど）
+app/config.py
+
+# その他
+.DS_Store
