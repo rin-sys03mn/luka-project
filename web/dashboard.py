@@ -730,7 +730,7 @@ def analysis_page():
             reader = csv.DictReader(f)
             for row in reader:
                 try:
-                    ts = row.get("Timestamp")
+                    ts = row.get("timestamp")
                     if not ts:
                         continue
 
@@ -738,8 +738,8 @@ def analysis_page():
                     hour = dt.hour
                     observed_dates.add(dt.date().isoformat())
 
-                    humidity = safe_float(row.get("Humidity(%)"))
-                    lux = safe_float(row.get("Lux"))
+                    humidity = safe_float(row.get("humidity_pct"))
+                    lux = safe_float(row.get("lux"))
 
                     if humidity is not None:
                         hourly[hour]["humidity"].append(humidity)
@@ -1006,7 +1006,7 @@ def anomaly_page():
     from collections import defaultdict
     from flask import request
 
-    log_file = "/home/pi/usneoides_project/data/environment_log.csv"
+    log_file = LOG_FILE
     data = defaultdict(lambda: {"hum": [], "lux": []})
 
     period = request.args.get("period", "7")
@@ -1029,13 +1029,13 @@ def anomaly_page():
         with open(log_file, "r", encoding="utf-8") as f:
             reader = csv.DictReader(f)
             for row in reader:
-                ts = row.get("Timestamp", "")
+                ts = row.get("timestamp", "")
                 if not ts:
                     continue
 
                 date = ts.split(" ")[0]
-                hum = safe_float(row.get("Humidity(%)"))
-                lux = safe_float(row.get("Lux"))
+                hum = safe_float(row.get("humidity_pct"))
+                lux = safe_float(row.get("lux"))
 
                 if hum is None or lux is None:
                     continue
